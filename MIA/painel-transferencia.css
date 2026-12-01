@@ -1,0 +1,108 @@
+:host {
+  display: block;
+}
+
+article {
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--cor-casa);
+  border-top-width: 6px;
+  border-radius: 8px;
+  /* mistura um pouquinho da cor da casa com o fundo escuro */
+  background: color-mix(in srgb, var(--cor-casa) 12%, #14122b);
+}
+
+h2 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--cor-casa);
+}
+
+p {
+  margin: 0.25rem 0 1rem;
+  font-size: 0.9rem;
+  color: #b9b4d6;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  animation: aparecer 0.4s ease;
+}
+
+button {
+  width: 100%;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #f1eefc;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: translateX(3px);
+}
+
+button:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+}
+
+/* estudante selecionado */
+button[aria-pressed='true'] {
+  background: var(--cor-casa);
+  color: #0f0d1f;
+  font-weight: bold;
+}
+
+/* estudante que acabou de ser transferido para esta casa */
+li[data-destaque='sim'] button {
+  border-color: #d4af37;
+  animation: brilho 1.6s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes brilho {
+  0%,
+  100% {
+    box-shadow: none;
+  }
+  40% {
+    box-shadow: 0 0 12px 3px #d4af37;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  li,
+  li[data-destaque='sim'] button {
+    animation: none;
+  }
+
+  button {
+    transition: none;
+  }
+}

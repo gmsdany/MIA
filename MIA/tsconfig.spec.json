@@ -1,0 +1,18 @@
+import { Estudante } from './estudante';
+
+export type CasaId = 'grifinoria' | 'sonserina' | 'corvinal' | 'lufa-lufa';
+
+export interface Casa {
+  id: CasaId;
+  nome: string;
+  cor: string;
+  estudantes: Estudante[];
+}
+
+// Dados fixos das casas (a ordem aqui é a ordem em que aparecem na tela).
+export const CASAS_HOGWARTS: ReadonlyArray<Omit<Casa, 'estudantes'>> = [
+  { id: 'grifinoria', nome: 'Grifinória', cor: '#e5484d' },
+  { id: 'sonserina', nome: 'Sonserina', cor: '#3fb472' },
+  { id: 'corvinal', nome: 'Corvinal', cor: '#5b8def' },
+  { id: 'lufa-lufa', nome: 'Lufa-Lufa', cor: '#e8b923' },
+];

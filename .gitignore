@@ -1,0 +1,41 @@
+# ---------- Dependências e builds
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# ---------- Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ---------- Dados locais (nunca versionar)
+backend/mammaia.db
+backend/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/.secret_key
+
+# ---------- Dataset Mini-MIAS (baixar separadamente, ver README)
+ia/dataset_organizado/
+ia/mias_raw/
+
+# ---------- Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# ---------- Arquivos compactados e de sistema
+*.zip
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# ---------- Editores e ferramentas
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
+*.log
