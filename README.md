@@ -4,6 +4,32 @@ Plataforma web de **apoio à análise de mamografias com inteligência artificia
 
 > ⚠️ **Projeto acadêmico.** O modelo é experimental e **não realiza diagnóstico**. Os resultados devem ser interpretados por um profissional habilitado. Todos os dados de demonstração são fictícios.
 
+![Análise de mamografia com IA](docs/screenshots/03-analise.png)
+
+---
+
+## Telas
+
+| Login | Dashboard do médico |
+|---|---|
+| ![Login](docs/screenshots/01-login.png) | ![Dashboard do médico](docs/screenshots/02-dashboard-medico.png) |
+
+| Detalhe do exame | Visualizador de imagem |
+|---|---|
+| ![Detalhe do exame](docs/screenshots/05-detalhe-exame.png) | ![Visualizador](docs/screenshots/06-visualizador.png) |
+
+| Histórico de exames (médico) | Exames na recepção (sem dados clínicos) |
+|---|---|
+| ![Exames](docs/screenshots/04-exames.png) | ![Recepção](docs/screenshots/07-recepcao-exames.png) |
+
+| Relatórios (administrador) | Usuários (administrador) |
+|---|---|
+| ![Relatórios](docs/screenshots/08-relatorios-admin.png) | ![Usuários](docs/screenshots/09-usuarios-admin.png) |
+
+<p align="center"><img src="docs/screenshots/10-mobile.png" alt="Versão para celular" width="280"></p>
+
+> As mamografias exibidas são do dataset público Mini-MIAS e os nomes de pacientes são fictícios.
+
 ---
 
 ## Funcionalidades
